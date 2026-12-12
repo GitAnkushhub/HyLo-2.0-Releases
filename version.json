@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageId": "com.hylo.music",
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "releasedAtUtc": "2026-12-12T06:10:44Z",
-  "apkFileName": "HyLo-v0.1.0-release.apk",
-  "apkUrl": "https://github.com/GitAnkushhub/HyLo-2.0-releases/releases/download/v0.1.0/HyLo-v0.1.0-release.apk",
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "releasedAtUtc": "2026-12-12T10:12:13Z",
+  "apkFileName": "HyLo-v0.2.0-release.apk",
+  "apkUrl": "https://github.com/GitAnkushhub/HyLo-2.0-releases/releases/download/v0.2.0/HyLo-v0.2.0-release.apk",
   "apkSizeBytes": 48312079,
-  "sha256": "c3754fcdd8711568edb7937677a4f53988df17c9911021b1c71a30fd20f5c317",
+  "sha256": "ec1edbd9e67237f555a5cf965974ea010b0c3299d871bed3a802d04823145f9e",
   "minAndroidApi": 34,
   "mandatory": false,
   "changelog": [
-    "Signed release v0.1.0 (build 1)"
+    "Signed release v0.2.0 (build 2)"
   ]
 }
